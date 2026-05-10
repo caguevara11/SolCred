@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+contracts/node_modules/
+
+# Frontend build output
+dist/
+build/
+.vite/
+
+# Test and coverage output
+coverage/
+.nyc_output/
+
+# Anchor / Solana generated artifacts
+contracts/target/
+contracts/.anchor/
+contracts/test-ledger/
+contracts/.programs/
+
+# Environment and local config
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+contracts/logs/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Temporary files
+tmp/
+temp/
+.cache/
